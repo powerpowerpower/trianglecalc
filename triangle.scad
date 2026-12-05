@@ -1,5 +1,6 @@
 //"A" means angle in degrees and "a" means opposite (BC) side.
 //1. You can use this module giving only 3 arguments for generate usable triangle, for calculation purposes you can set last variable calc=true, then giving at least two sides and one angle you can pick from SSA and SAS triangles generated in echo() output. AAS calculation is trivial and outputs only one figure or nothing, same with SSS, AAA triangles exists but have any perimeter lenght >0 you wish for, so calculation is used only for generate triangles by two sides and a angle, examples 
+//triangle(a=20,b=5, C=30,calc=false);
 //triangle(a=20,b=5,c=4,A=4,B=70,C=30,calc=true); // found 5 triangles: acA abA bcB and two bcC
 //triangle(20,5,4,0,70,30,true);//  found 3 triangles: bcB and two bcC
 //triangle(20,5,4,0,0,30,true);// only two bcC
